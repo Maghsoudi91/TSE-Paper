@@ -1,0 +1,56 @@
+{
+  "timestamp": "2026-04-10T13:29:21.398692",
+  "configuration": {
+    "correlation_threshold": 0.15,
+    "min_threshold": 0.05,
+    "correlation_method": "pearson",
+    "portfolio_size": 10,
+    "min_portfolio_size": 5,
+    "weighting_scheme": "equal",
+    "risk_free_rate": 0.08,
+    "random_seed": 42,
+    "trading_days_per_year": 252,
+    "data_path": "data\\processed\\tse_prices_2001_2020.pkl",
+    "output_dir": "results"
+  },
+  "preprocessing": {
+    "final_stocks": 344,
+    "trading_days": 5216,
+    "mean_return": 0.00014824994884747591,
+    "mean_volatility": 0.025164522743877406
+  },
+  "correlation": {
+    "mean": 0.00010091177378930754,
+    "median": 3.7906561605649246e-05,
+    "std": 0.013838822672187048,
+    "min": -0.07073286233953412,
+    "max": 0.058449358619814436
+  },
+  "network": {
+    "nodes": 100,
+    "edges": 2443,
+    "threshold_used": 0.002303283995893539,
+    "density": 0.49353535353535355,
+    "avg_degree": 48.86,
+    "clustering": 0.4944888266050749
+  },
+  "communities": {
+    "num_communities": 7,
+    "modularity": 0.11321299574022449
+  },
+  "portfolio": {
+    "returns": {
+      "cumulative": -0.049503844416113774,
+      "annualized": -0.049503844416113774
+    },
+    "risk": {
+      "volatility": 0.14064362218172752,
+      "max_drawdown": -0.17373587084452952
+    },
+    "risk_adjusted": {
+      "beta": 0.7182038629746416,
+      "sharpe_ratio": -0.9207942913243526,
+      "treynor_index": -0.1803162738219445
+    }
+  }
+}
